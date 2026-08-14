@@ -1,0 +1,237 @@
+[
+  {
+    "source": "classes.txt",
+    "chunk_id": 0,
+    "text": "UIAI Gym - Fitness Classes & Group Schedule\n\nUIAI Gym offers a diverse schedule of group fitness classes led by certified master instructors. All classes are suitable for beginner, intermediate, and advanced levels, with exercise modifications provided.\n\nGroup Class Descriptions & Schedule:\n\n1. High-Intensity Interval Training (HIIT Blast)\n- Description: Full-body calorie burner combining bodyweight explosive movements, kettlebells, and cardio intervals.\n- Schedule: Monday, Wednesday, Friday | 7"
+  },
+  {
+    "source": "classes.txt",
+    "chunk_id": 1,
+    "text": "ht explosive movements, kettlebells, and cardio intervals.\n- Schedule: Monday, Wednesday, Friday | 7:00 AM – 7:45 AM & 7:00 PM – 7:45 PM\n- Difficulty Level: Intermediate to Advanced\n- Main Instructor: Vikram Rathore\n\n2. Power Vinyasa Yoga & Mobility\n- Description: Focuses on core strength, flexibility, posture alignment, breathwork, and muscle recovery.\n- Schedule: Tuesday, Thursday, Saturday | 6:15 AM – 7:15 AM & 6:00 PM – 7:00 PM\n- Difficulty Level: All Levels (Beginner Friendly)\n- Main Instru"
+  },
+  {
+    "source": "classes.txt",
+    "chunk_id": 2,
+    "text": "15 AM – 7:15 AM & 6:00 PM – 7:00 PM\n- Difficulty Level: All Levels (Beginner Friendly)\n- Main Instructor: Ananya Sharma\n\n3. Zumba Dance Fitness\n- Description: High-energy dance workout set to Latin and international rhythms. Excellent cardiovascular exercise.\n- Schedule: Monday, Wednesday, Friday | 6:00 PM – 7:00 PM\n- Difficulty Level: All Levels\n- Main Instructor: Priya Malhotra\n\n4. Heavy Strength & Barbell Conditioning\n- Description: Instructional weightlifting session focusing on deadlifts, s"
+  },
+  {
+    "source": "classes.txt",
+    "chunk_id": 3,
+    "text": "h & Barbell Conditioning\n- Description: Instructional weightlifting session focusing on deadlifts, squats, bench press form, and progressive overload principles.\n- Schedule: Tuesday & Thursday | 7:30 PM – 8:30 PM\n- Difficulty Level: Intermediate\n- Main Instructor: Marcus Vance\n\n5. Functional Core & Mobility\n- Description: Core strengthening, balance drills, and athletic joint stabilization exercises.\n- Schedule: Saturday | 8:00 AM – 9:00 AM\n- Difficulty Level: All Levels\n- Main Instructor: Rajes"
+  },
+  {
+    "source": "classes.txt",
+    "chunk_id": 4,
+    "text": "es.\n- Schedule: Saturday | 8:00 AM – 9:00 AM\n- Difficulty Level: All Levels\n- Main Instructor: Rajesh Kumar\n\nClass Booking Policy:\n- Members can reserve group class slots up to 48 hours in advance via the UIAI Gym front desk or mobile app.\n- Maximum capacity per class is 20 participants to ensure proper instructor attention and safety."
+  },
+  {
+    "source": "equipment.txt",
+    "chunk_id": 5,
+    "text": "UIAI Gym - Equipment & Training Zones\n\nUIAI Gym is fully equipped with state-of-the-art, commercial-grade fitness equipment from top global brands (Hammer Strength, Life Fitness, Rogue Fitness, and Eleiko).\n\n1. Strength & Power Training Area:\n- 4 Heavy-Duty Power Racks & Olympic Squat Cages with safety spotter arms\n- 3 Dedicated Deadlift & Olympic Weightlifting Platforms with rubber bumper plates (Eleiko)\n- 4 Adjustable Flat / Incline / Decline Benches\n- Dumbbell Rack ranging from 2.5 kg up to 5"
+  },
+  {
+    "source": "equipment.txt",
+    "chunk_id": 6,
+    "text": "(Eleiko)\n- 4 Adjustable Flat / Incline / Decline Benches\n- Dumbbell Rack ranging from 2.5 kg up to 50 kg (in 2.5 kg increments)\n- Fixed Barbell Rack (Straight & EZ-Curl Bars) from 10 kg to 40 kg\n- Smith Machine with linear bearings\n- Plate-Loaded Leg Press (45-degree angle), Hack Squat, and Hip Thrust Machine\n\n2. Cable & Selectorized Machine Zone:\n- Dual 8-Station Cable Crossover & Functional Trainer Towers\n- Lat Pulldown & Seated Cable Row Stations\n- Leg Extension & Seated Leg Curl Machines\n- P"
+  },
+  {
+    "source": "equipment.txt",
+    "chunk_id": 7,
+    "text": "ner Towers\n- Lat Pulldown & Seated Cable Row Stations\n- Leg Extension & Seated Leg Curl Machines\n- Pec Deck / Rear Delt Fly Cable Machine\n- Overhead Shoulder Press & Chest Press selectorized stations\n\n3. Cardio Zone:\n- 10 Commercial Touchscreen Treadmills with interactive virtual routes and incline up to 15%\n- 6 Elliptical Cross-Trainers with adjustable magnetic resistance\n- 4 Upright & Recumbent Exercise Stationary Bikes\n- 2 Commercial Stairmaster StepMills\n- 4 Concept2 Air Ergometer Rowing Mac"
+  },
+  {
+    "source": "equipment.txt",
+    "chunk_id": 8,
+    "text": "Exercise Stationary Bikes\n- 2 Commercial Stairmaster StepMills\n- 4 Concept2 Air Ergometer Rowing Machines\n- 2 Concept2 BikeErg & Assault AirBikes for high-intensity cardio\n\n4. Functional Turf & Conditioning Zone:\n- 20-meter Sled Track with heavy Prowler Sled and weight plates\n- Kettlebells (4 kg to 36 kg)\n- Wall Balls (4 kg to 12 kg) & Plyometric Jump Boxes\n- Battle Ropes, Resistance Bands, and Suspension Trainers (TRX)\n- Agility Ladders, Medicine Balls, and Slam Balls"
+  },
+  {
+    "source": "equipment.txt",
+    "chunk_id": 9,
+    "text": "spension Trainers (TRX)\n- Agility Ladders, Medicine Balls, and Slam Balls"
+  },
+  {
+    "source": "facilities.txt",
+    "chunk_id": 10,
+    "text": "UIAI Gym - Amenities & Facilities\n\nUIAI Gym provides world-class amenities to complement your training routine:\n\n1. Locker Rooms & Changing Lounges:\n- Separate premium locker rooms for men and women equipped with digital keypad pin lockers.\n- Individual private hot & cold rainfall shower cubicles.\n- High-speed hair dryers, vanity mirrors, and premium hand washes.\n\n2. Hydro-Thermal Recovery Lounge:\n- Infrared Sauna Rooms (Available for Half-Yearly and Yearly plan members).\n- Cold Plunge Tub for p"
+  },
+  {
+    "source": "facilities.txt",
+    "chunk_id": 11,
+    "text": "- Infrared Sauna Rooms (Available for Half-Yearly and Yearly plan members).\n- Cold Plunge Tub for post-workout muscle inflammation reduction (Scheduled sessions on Wednesday & Saturday).\n\n3. UIAI Protein & Fuel Bar:\n- Freshly prepared post-workout whey protein shakes, BCAA energy infusions, and pre-workout drinks.\n- Healthy snacks, high-protein energy bars, and cold-pressed juices.\n- Filtered alkaline water hydrations stations installed across all workout floors (Free access).\n\n4. Parking & Acc"
+  },
+  {
+    "source": "facilities.txt",
+    "chunk_id": 12,
+    "text": "aline water hydrations stations installed across all workout floors (Free access).\n\n4. Parking & Accessibility:\n- Dedicated basement parking area with free 2-hour parking for all active gym members.\n- Elevator access for full wheelchair accessibility across all floors.\n\n5. High-Speed Wi-Fi & Acoustics:\n- Free high-speed Wi-Fi throughout the premises (`UIAI_Member_WiFi`).\n- High-fidelity surround sound system with energetic, curated workout playlists."
+  },
+  {
+    "source": "facilities.txt",
+    "chunk_id": 13,
+    "text": "ound system with energetic, curated workout playlists."
+  },
+  {
+    "source": "faq.txt",
+    "chunk_id": 14,
+    "text": "UIAI Gym - Frequently Asked Questions (FAQ)\n\nQ: What are the gym timings?\nA: UIAI Gym is open Monday to Saturday from 5:00 AM to 10:00 PM. On Sundays, the gym is open from 6:00 AM to 12:00 PM.\n\nQ: How much does a monthly membership cost?\nA: The monthly standard membership plan costs ₹1,500 per month.\n\nQ: Are there any discounts on long-term memberships?\nA: Yes! The Quarterly plan costs ₹4,000 (saves ₹500), the Half-Yearly plan costs ₹7,000 (saves ₹2,000), and the Yearly VIP plan costs ₹12,000 (s"
+  },
+  {
+    "source": "faq.txt",
+    "chunk_id": 15,
+    "text": "es ₹500), the Half-Yearly plan costs ₹7,000 (saves ₹2,000), and the Yearly VIP plan costs ₹12,000 (saves ₹6,000 compared to paying monthly).\n\nQ: Does UIAI Gym offer personal training?\nA: Yes, UIAI Gym has certified personal trainers specializing in weight loss, hypertrophy, strength, HIIT, and injury rehabilitation. Packages start at ₹5,000 for 10 sessions.\n\nQ: Are group classes included in the membership?\nA: Group classes (Yoga, Zumba, HIIT) are included with Quarterly, Half-Yearly, and Yearly"
+  },
+  {
+    "source": "faq.txt",
+    "chunk_id": 16,
+    "text": "mbership?\nA: Group classes (Yoga, Zumba, HIIT) are included with Quarterly, Half-Yearly, and Yearly membership plans. Monthly members can attend classes by purchasing single-class passes.\n\nQ: Can I freeze my membership if I travel?\nA: Members on the Yearly plan can freeze their membership for up to 30 days once per year.\n\nQ: Do you offer trial passes?\nA: Yes, day passes are available for ₹300 per day. Additionally, 1-day free trial passes are available for first-time local visitors upon presenti"
+  },
+  {
+    "source": "faq.txt",
+    "chunk_id": 17,
+    "text": "day. Additionally, 1-day free trial passes are available for first-time local visitors upon presenting valid ID.\n\nQ: Is personal training included in standard plans?\nA: Standard monthly plans do not include 1-on-1 personal training sessions, though floor trainers are always present to help with form and equipment orientation. Half-Yearly plans include 4 PT sessions, and Yearly VIP plans include 10 PT sessions.\n\nQ: What should I bring on my first day?\nA: Bring clean athletic shoes, comfortable wo"
+  },
+  {
+    "source": "faq.txt",
+    "chunk_id": 18,
+    "text": "PT sessions.\n\nQ: What should I bring on my first day?\nA: Bring clean athletic shoes, comfortable workout clothes, a personal workout towel, a water bottle, and your government photo ID for registration."
+  },
+  {
+    "source": "gym_overview.txt",
+    "chunk_id": 19,
+    "text": "UIAI Gym - General Overview\n\nUIAI Gym is a premier high-performance fitness center dedicated to helping individuals transform their physical strength, endurance, and overall wellness. Founded with a vision to combine modern scientific training methodologies with elite facility standards, UIAI Gym offers a comprehensive 15,000 sq. ft. air-conditioned training environment.\n\nCore Offerings & Training Disciplines:\n- Heavy Strength & Resistance Training: Equipped with Olympic lifting platforms, custo"
+  },
+  {
+    "source": "gym_overview.txt",
+    "chunk_id": 20,
+    "text": "Disciplines:\n- Heavy Strength & Resistance Training: Equipped with Olympic lifting platforms, customized power racks, and precision plate-loaded machinery.\n- Cardiovascular Conditioning: Advanced treadmills, spin bikes, rowers, stairmasters, and assault bikes with real-time biometric tracking.\n- Functional & Cross-Training Zone: Dedicated turf area for sled pushes, kettlebell training, plyometrics, wall balls, and bodyweight conditioning.\n- High-Intensity Interval Training (HIIT): Daily structu"
+  },
+  {
+    "source": "gym_overview.txt",
+    "chunk_id": 21,
+    "text": "s, wall balls, and bodyweight conditioning.\n- High-Intensity Interval Training (HIIT): Daily structured group conditioning sessions designed to burn fat and boost cardiovascular fitness.\n- Mind & Body Studio: Temperature-controlled studio space for Yoga, Pilates, and mobility recovery classes.\n- Group Dance & Rhythm: Energetic Zumba and Aerobics classes led by certified group instructors.\n- Customized Personal Training: One-on-one coaching with certified personal trainers specializing in body tr"
+  },
+  {
+    "source": "gym_overview.txt",
+    "chunk_id": 22,
+    "text": "ized Personal Training: One-on-one coaching with certified personal trainers specializing in body transformation, injury rehabilitation, athletic performance, and body composition optimization.\n\nLocation & Vibe:\nUIAI Gym features an immersive dark aesthetic layout with dynamic neon accent lighting, high-flow air purification systems, ambient motivation acoustics, and dedicated recovery zones. Whether you are a beginner taking your first steps or an elite athlete, UIAI Gym provides a welcoming, r"
+  },
+  {
+    "source": "gym_overview.txt",
+    "chunk_id": 23,
+    "text": "her you are a beginner taking your first steps or an elite athlete, UIAI Gym provides a welcoming, results-driven community."
+  },
+  {
+    "source": "membership.txt",
+    "chunk_id": 24,
+    "text": "UIAI Gym - Membership Plans & Options\n\nUIAI Gym offers flexible membership tiers tailored to suit different fitness goals, commitment levels, and training preferences.\n\n1. Monthly Standard Pass\n- Duration: 1 Month (30 Days)\n- Tier Access: Full access to strength, cardio, and functional training areas.\n- Locker & Shower Access: Included.\n- Personal Trainer Inclusion: No. Includes 1 complimentary orientation & fitness assessment session with a floor trainer.\n\n2. Quarterly Power Plan\n- Duration: 3"
+  },
+  {
+    "source": "membership.txt",
+    "chunk_id": 25,
+    "text": "ientation & fitness assessment session with a floor trainer.\n\n2. Quarterly Power Plan\n- Duration: 3 Months (90 Days)\n- Tier Access: Full gym floor access + unlimited access to all group classes (Yoga, Zumba, HIIT).\n- Locker & Shower Access: Included + complimentary workout towel service.\n- Personal Trainer Inclusion: No. Includes 2 complimentary personal training trial sessions (1-on-1).\n\n3. Half-Yearly Elite Plan\n- Duration: 6 Months (180 Days)\n- Tier Access: Full gym floor access + unlimited g"
+  },
+  {
+    "source": "membership.txt",
+    "chunk_id": 26,
+    "text": "Yearly Elite Plan\n- Duration: 6 Months (180 Days)\n- Tier Access: Full gym floor access + unlimited group classes + priority booking for peak-hour lockers.\n- Locker & Shower Access: Included + complimentary locker rental.\n- Personal Trainer Inclusion: Includes 4 dedicated 1-on-1 personal training coaching sessions.\n\n4. Yearly Ultimate VIP Membership\n- Duration: 12 Months (365 Days)\n- Tier Access: All-access VIP membership (Gym floor, all group fitness classes, recovery lounge access).\n- Locker &"
+  },
+  {
+    "source": "membership.txt",
+    "chunk_id": 27,
+    "text": "ll-access VIP membership (Gym floor, all group fitness classes, recovery lounge access).\n- Locker & Shower Access: Dedicated private locker + premium towel service.\n- Personal Trainer Inclusion: Includes 10 dedicated 1-on-1 personal training sessions, customized macro nutritional planning, and monthly InBody biometrics analysis.\n- Bonus: 30 days of membership freeze allowance per year for travel or medical reasons."
+  },
+  {
+    "source": "membership.txt",
+    "chunk_id": 28,
+    "text": "r medical reasons."
+  },
+  {
+    "source": "pricing.txt",
+    "chunk_id": 29,
+    "text": "UIAI Gym - Pricing Schedule\n\nAll pricing at UIAI Gym is transparent with no hidden admission fees or maintenance charges. Prices listed below are inclusive of all applicable taxes.\n\nStandard Membership Rates:\n- Monthly Membership: ₹1,500 per month\n  * Includes: Gym floor access, orientation assessment.\n- Quarterly Membership (3 Months): ₹4,000 total (Effective rate ₹1,333/month)\n  * Includes: Gym floor + Group classes + 2 PT intro sessions.\n- Half-Yearly Membership (6 Months): ₹7,000 total (Effe"
+  },
+  {
+    "source": "pricing.txt",
+    "chunk_id": 30,
+    "text": "floor + Group classes + 2 PT intro sessions.\n- Half-Yearly Membership (6 Months): ₹7,000 total (Effective rate ₹1,166/month)\n  * Includes: All access + Group classes + 4 PT coaching sessions + locker rental.\n- Yearly Membership (12 Months): ₹12,000 total (Effective rate ₹1,000/month)\n  * Includes: VIP All-Access + Group classes + 10 PT sessions + Nutrition Plan + InBody scans + 30-day freeze privilege.\n\nPersonal Training Packages (Add-on Coaching):\n- 10 Sessions PT Pack: ₹5,000\n- 24 Sessions PT"
+  },
+  {
+    "source": "pricing.txt",
+    "chunk_id": 31,
+    "text": "lege.\n\nPersonal Training Packages (Add-on Coaching):\n- 10 Sessions PT Pack: ₹5,000\n- 24 Sessions PT Pack (Body Transformation): ₹10,000\n- Single Drop-in PT Session: ₹600\n\nDay Pass / Visitor Rates:\n- Single Day Visitor Pass: ₹300 per day (Includes full gym access for 1 calendar day).\n\nPayment Options Accepted:\n- Credit / Debit Cards (Visa, MasterCard, Amex)\n- UPI (Google Pay, PhonePe, Paytm)\n- Net Banking & Bank Transfers\n- Flexible Zero-Interest EMI plans available for 6-Month and 12-Month membe"
+  },
+  {
+    "source": "pricing.txt",
+    "chunk_id": 32,
+    "text": "Banking & Bank Transfers\n- Flexible Zero-Interest EMI plans available for 6-Month and 12-Month memberships."
+  },
+  {
+    "source": "rules.txt",
+    "chunk_id": 33,
+    "text": "UIAI Gym - Member Rules, Guidelines & Policies\n\nTo ensure a safe, hygienic, and respectful environment for all members, UIAI Gym enforces the following code of conduct:\n\n1. Membership & Entry Rules:\n- Members must scan their digital QR membership pass at the reception turnstile upon entry.\n- Memberships are non-transferable and non-refundable under standard terms.\n- Age requirement: Minimum age for membership is 16 years. Minors (under 18) require parental/guardian consent.\n\n2. Dress Code & Foot"
+  },
+  {
+    "source": "rules.txt",
+    "chunk_id": 34,
+    "text": "r membership is 16 years. Minors (under 18) require parental/guardian consent.\n\n2. Dress Code & Footwear:\n- Appropriate athletic clothing (t-shirts, tank tops, shorts, track pants, moisture-wicking activewear) must be worn at all times.\n- Clean, closed-toe athletic shoes (running shoes, cross-trainers, powerlifting shoes) are mandatory on the gym floor. Sandals, flip-flops, crocs, or barefoot training (except in designated yoga areas) are strictly prohibited.\n\n3. Hygiene & Sanitation:\n- Members"
+  },
+  {
+    "source": "rules.txt",
+    "chunk_id": 35,
+    "text": "ning (except in designated yoga areas) are strictly prohibited.\n\n3. Hygiene & Sanitation:\n- Members MUST carry a personal workout towel at all times to place over bench surfaces and equipment pads.\n- Please wipe down equipment, handles, and mats after every use using the provided antibacterial spray stations located throughout the floor.\n- Personal hygiene and deodorant use are strongly encouraged for shared comfort.\n\n4. Equipment Usage Etiquette:\n- Always re-rack weights, dumbbells, barbells, a"
+  },
+  {
+    "source": "rules.txt",
+    "chunk_id": 36,
+    "text": "for shared comfort.\n\n4. Equipment Usage Etiquette:\n- Always re-rack weights, dumbbells, barbells, and plates to their designated stands immediately after use.\n- Do NOT drop weights or dumbbells on non-platform floor surfaces.\n- Monopolizing multiple machines during peak hours is prohibited. Please allow fellow members to \"work in\" between sets.\n- Use collars/clips on all barbell lifting setups for personal and floor safety.\n\n5. Guest & Visitor Policy:\n- Active members on Quarterly, Half-Yearly,"
+  },
+  {
+    "source": "rules.txt",
+    "chunk_id": 37,
+    "text": "r personal and floor safety.\n\n5. Guest & Visitor Policy:\n- Active members on Quarterly, Half-Yearly, or Yearly plans receive 2 complimentary Guest Passes per quarter.\n- All guests must present a valid government ID at reception before floor access.\n\n6. Cancellation & Freeze Policy:\n- Yearly members may freeze their membership for up to 30 days once per contract year by providing written notification 7 days in advance.\n- Cancellations due to medical relocation require a certified doctor's note or"
+  },
+  {
+    "source": "rules.txt",
+    "chunk_id": 38,
+    "text": "on 7 days in advance.\n- Cancellations due to medical relocation require a certified doctor's note or official relocation proof."
+  },
+  {
+    "source": "timings.txt",
+    "chunk_id": 39,
+    "text": "UIAI Gym - Operating Hours & Timings\n\nUIAI Gym operates with extensive working hours to accommodate early risers, working professionals, and night training enthusiasts.\n\nStandard Operating Schedule:\n- Monday to Saturday: 5:00 AM to 10:00 PM (Continuous operations)\n  * Peak Hours: 6:30 AM – 9:30 AM (Morning) & 6:00 PM – 9:00 PM (Evening)\n  * Off-Peak Hours: 10:00 AM – 4:00 PM (Ideal for quieter training)\n- Sunday: 6:00 AM to 12:00 PM (Half-day morning session only)\n\nSpecial Hours & Holidays:\n- Na"
+  },
+  {
+    "source": "timings.txt",
+    "chunk_id": 40,
+    "text": "ining)\n- Sunday: 6:00 AM to 12:00 PM (Half-day morning session only)\n\nSpecial Hours & Holidays:\n- National Holidays (Republic Day, Independence Day, Gandhi Jayanti): 6:00 AM to 12:00 PM (Morning session only).\n- Festival Holidays (Diwali, New Year's Day): Closed for full maintenance. Prior announcements are made on the gym notice board and app 7 days in advance.\n- Maintenance Window: Deep sanitization and equipment maintenance take place every Sunday between 12:30 PM and 4:00 PM."
+  },
+  {
+    "source": "timings.txt",
+    "chunk_id": 41,
+    "text": "tion and equipment maintenance take place every Sunday between 12:30 PM and 4:00 PM."
+  },
+  {
+    "source": "trainers.txt",
+    "chunk_id": 42,
+    "text": "UIAI Gym - Certified Personal Trainers\n\nUIAI Gym features an elite team of certified personal trainers committed to delivering safe, structured, and goal-oriented training programs.\n\n1. Vikram Rathore - Head Fitness Coach & HIIT Specialist\n- Specialization: Hypertrophy, Body Transformation, HIIT Conditioning, Fat Loss\n- Certification: NSCA Certified Strength & Conditioning Specialist (CSCS), ACE Certified Personal Trainer\n- Experience: 10+ Years in Elite Fitness Coaching\n- Category: Personal Tra"
+  },
+  {
+    "source": "trainers.txt",
+    "chunk_id": 43,
+    "text": "ertified Personal Trainer\n- Experience: 10+ Years in Elite Fitness Coaching\n- Category: Personal Training & HIIT Group Classes\n\n2. Ananya Sharma - Mind & Body Specialist / Yoga Master\n- Specialization: Vinyasa Yoga, Postural Correction, Core Stabilization, Athletic Mobility, Injury Rehab\n- Certification: E-RYT 500 Yoga Alliance Certified, NASM Corrective Exercise Specialist (CES)\n- Experience: 8 Years in Holistic Wellness & Mobility Coaching\n- Category: Yoga, Pilates & Mobility\n\n3. Marcus Vance"
+  },
+  {
+    "source": "trainers.txt",
+    "chunk_id": 44,
+    "text": "ears in Holistic Wellness & Mobility Coaching\n- Category: Yoga, Pilates & Mobility\n\n3. Marcus Vance - Heavy Strength & Powerlifting Coach\n- Specialization: Barbell Mechanics, Powerlifting, Muscle Building, Athletic Strength\n- Certification: CSCS, ISSA Master Trainer\n- Experience: 12 Years in Competitive Weightlifting & Strength Coaching\n- Category: Strength & Heavy Resistance Training\n\n4. Priya Malhotra - Group Fitness & Zumba Master\n- Specialization: Aerobics, Dance Conditioning, Rhythm Cardio,"
+  },
+  {
+    "source": "trainers.txt",
+    "chunk_id": 45,
+    "text": "lhotra - Group Fitness & Zumba Master\n- Specialization: Aerobics, Dance Conditioning, Rhythm Cardio, Caloric Burn\n- Certification: Licensed Zumba Instructor (ZIN), AFAA Group Fitness Instructor\n- Experience: 6 Years in Group Exercise Instruction\n- Category: Zumba & Group Dance Conditioning\n\n5. Rajesh Kumar - Functional Fitness & Rehabilitation Coach\n- Specialization: Functional Movement Screen (FMS), Post-Rehab Strength, Sports Performance\n- Certification: NASM Certified Personal Trainer, FMS Le"
+  },
+  {
+    "source": "trainers.txt",
+    "chunk_id": 46,
+    "text": "S), Post-Rehab Strength, Sports Performance\n- Certification: NASM Certified Personal Trainer, FMS Level 2 Specialist\n- Experience: 7 Years in Athletic Rehabilitation & Functional Fitness\n- Category: Personal Training & Functional Mobility"
+  }
+]
